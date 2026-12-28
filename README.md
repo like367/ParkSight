@@ -13,7 +13,8 @@ ParkSight 是一个在电脑端运行的停车场车位占用识别系统，支�
 完整交付包以 GitHub Release 附件形式发布（约 487 MiB）：
 
 - **发布页面**：https://github.com/like367/ParkSight/releases/tag/v1.0.0
-- **附件文件**：`停车场车位识别系统_完整交付.zip`
+- **附件文件**：`ParkSight_v1.0.0_Complete_Delivery.zip`（原文件名：`停车场车位识别系统_完整交付.zip`）
+- **直接下载**：https://github.com/like367/ParkSight/releases/download/v1.0.0/ParkSight_v1.0.0_Complete_Delivery.zip
 - **大小**：510,858,994 字节
 - **SHA-256**：`994c938475503fee29de0ad15dfbd4661c95109a63a0adf14c053caeadaf8142`
 
